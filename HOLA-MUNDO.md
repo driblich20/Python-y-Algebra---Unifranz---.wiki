@@ -87,7 +87,7 @@ Python acepta comillas simples (') o comillas dobles (") o triples (''' o """), 
 La documentacion es fundamental a la hora de realizar un software pues nos ayuda a entender en nuestras propias palabras que hace un codigo especifico en alguna parte, pues en consecuencia de comentar adecuadamente el codigo, se tiene el riesgo de olvidar que hace cierta parte del codigo, teniendo que leerlo y volver a entenderlo, ademas que si alguien modifica el codigo, le sera dificultoso tener que enteder por si solo el codigo nuevamente.
 Los comentarios son textos que Python no reconoce como codigo, por lo que al ejecutarse o interpretarse al leer cada linea, si encuentra un comentario no lo tomara en cuenta y continuara, los comentarios son denotados mediante el simbolo de numeral **#** y tambien mediante triple comilla, por ejemplo:
 
- `nombre_usuario = "Pepe"` # Esta es la variable que almacena el nombre del usuario
+ `nombre_usuario = "Pepe" # Esta es la variable que almacena el nombre del usuario`
 
  `# Este codigo no es reconocido por Python` 
 
