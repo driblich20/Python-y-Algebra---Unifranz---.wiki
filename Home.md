@@ -1,4 +1,4 @@
-![](https://encrypted.google.com/search?q=python&source=lnms&tbm=isch&sa=X&ved=0ahUKEwidxMHU2ZbMAhWK1B4KHYjFBMAQ_AUIBygB&biw=1600&bih=789#imgrc=GkmX8DH3f7DC_M%3A)
+![](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png)
 
 # Bienvenidos a la Wiki de Python-y-Algebra---Unifranz---!
 
@@ -11,4 +11,6 @@ Las razones del porque se escogio dicho lenguaje para desarrollar el proyecto so
 - Es un lenguaje ampliamente usado por las Universidades en el mundo como introducción a programación.
 
 Fue inventado en 1991 por: Guido van Rossum.
+
+En la siguiente pagina comenzaremos dando los primeros pasos para entender este gran lenguaje.
 
