@@ -20,7 +20,7 @@ imprimira si ha ganado el jugador 1 o el jugador 2.
         Tijera pierde con piedra
 
 Funciones que puedan ser ayuda:
-* La funcion precreada en Python ´raw_input("Mensaje para obtener datos: ")´ obtiene datos desde teclado.
-* La funcion ´print ´, imprime informacion por pantalla.
+* La funcion precreada en Python `raw_input("Mensaje para obtener datos: ")` obtiene datos desde teclado.
+* La funcion `print var`, imprime informacion por pantalla.
     
     
