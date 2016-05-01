@@ -1,6 +1,6 @@
 # Contar los 100 primeros numeros pares
 
-La practica del tema de "Bucles" consiste en recorrer los primeros 100 numeros enteros, mediante un bucle `while`, los detalles de la practica estaran en el archivo `practica_ii.py`, en la seccion de <>Code.
+La practica del tema de "Bucles" consiste en recorrer los primeros 100 numeros enteros, mediante un bucle `while`, los detalles de la practica estaran en el archivo `practica_ii.py`, en la seccion de <>Code, o ingresen directamente en: https://github.com/driblich20/Python-y-Algebra---Unifranz---/blob/master/practica_ii.py. 
 
 @Parametros:
 
