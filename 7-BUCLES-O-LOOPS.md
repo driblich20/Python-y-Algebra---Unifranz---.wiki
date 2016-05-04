@@ -35,3 +35,8 @@ Los bucles FOR cumplen la funcion de iterar a una secuencia determinada, esta pu
 
                `declaraciones_de_codigo`
 
+
+secuencia: Puede ser bien una **cadena de caracteres o una lista**, la var_a_iterar sera el primer elemento de la lista (empezando siempre desde el indice 0)
+
+var_a_iterar: Es una variable que adquiere el primer valor de la secuencia, recorriendola hasta terminar.
+
