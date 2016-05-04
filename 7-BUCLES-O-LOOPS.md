@@ -26,3 +26,12 @@ expresion: Condicion booleana a ser evaluada, si esta condicion es Verdadera (Tr
 **OJO: El bucle debe terminar algun instante, pues sino sera un bucle infinito, y habra que interrumpir la ejecucion del programa, mediante Ctrl + C**
 
 declaraciones de codigo: Operaciones a ser ejecutadas una cierta cantidad de veces.
+
+## Bucles FOR
+
+Los bucles FOR cumplen la funcion de iterar a una secuencia determinada, esta puede ser una **cadena de caracteres o una lista**, su sintaxis es la siguiente:
+
+`for var_a_iterar in secuencia:`
+
+               `declaraciones_de_codigo`
+
